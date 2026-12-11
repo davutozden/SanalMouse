@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Sanal Mouse</string>
+    <string name="service_desc">Ekranda bir fare imleci ve touchpad gösterir. Touchpad ile imleci hareket ettirir, imlecin olduğu yere tıklama, sağ tıklama, kaydırma ve sürükleme hareketleri gönderir. Hiçbir veri toplamaz veya ekran içeriğini okumaz.</string>
+</resources>
