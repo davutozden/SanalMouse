@@ -14,7 +14,7 @@ import kotlin.math.hypot
 
 /** Tam ekran katmanda fare okunu çizer. */
 class CursorView(ctx: Context, private val svc: MouseService) : View(ctx) {
-    var pressed = false
+    var clicking = false
     private val loc = IntArray(2)
     private val d = resources.displayMetrics.density
     private val s = d * 1.4f
@@ -44,7 +44,7 @@ class CursorView(ctx: Context, private val svc: MouseService) : View(ctx) {
         getLocationOnScreen(loc)
         canvas.save()
         canvas.translate(svc.cx - loc[0], svc.cy - loc[1])
-        fill.color = if (pressed) 0xFF4FC3F7.toInt() else Color.WHITE
+        fill.color = if (clicking) 0xFF4FC3F7.toInt() else Color.WHITE
         canvas.drawPath(arrow, fill)
         canvas.drawPath(arrow, stroke)
         canvas.restore()

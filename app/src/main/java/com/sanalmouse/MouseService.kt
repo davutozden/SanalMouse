@@ -355,10 +355,10 @@ class MouseService : AccessibilityService() {
     }
 
     private fun flashCursor() {
-        cursorView?.pressed = true
+        cursorView?.clicking = true
         cursorView?.invalidate()
         handler.postDelayed({
-            cursorView?.pressed = false
+            cursorView?.clicking = false
             cursorView?.invalidate()
         }, 150)
     }
@@ -421,7 +421,7 @@ class MouseService : AccessibilityService() {
         lastMoveTime = 0L
         dragPoints.clear()
         dragPoints.add(floatArrayOf(cx, cy))
-        cursorView?.pressed = true
+        cursorView?.clicking = true
         cursorView?.invalidate()
     }
 
@@ -447,7 +447,7 @@ class MouseService : AccessibilityService() {
     private fun endDrag(send: Boolean) {
         if (!dragActive) return
         dragActive = false
-        cursorView?.pressed = false
+        cursorView?.clicking = false
         cursorView?.invalidate()
         if (!send) return
 
